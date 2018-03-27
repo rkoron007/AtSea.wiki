@@ -1,4 +1,4 @@
-HouseList, a CraigsList Housing clone, is a real estate listing website where users can create and browse housing listing.
+AtSea, an Etsy clone, is a website where users can browse purchase nautical content other users.
 
 1. Hosting on Heroku (0.5 days)
 2. New account creation, login, and guest/demo login (2 days)
