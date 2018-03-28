@@ -1,29 +1,36 @@
-![](https://photos.google.com/album/AF1QipNqGkG_28JAE5bE9R01YRF7tBLWZhoJUklgyTZg)**App**
+**App**
 * NavBar
-* MainPage (all other Components are rendered inside here)
+* MainPage 
 * Footer
+* Header
 
-**Session Form**
+
+**Header**
+**Components:**
+* Search
+* Current User Session
+* Cart
+
+**Session Form Modal**
 * SessionFormContainer
 * SessionForm
 
 
+**Listings**
+
+ListingIndexContainer
+ListingIndex
+ListingIndexItems
+(Listing Show)
+
 **User Pager**
-* ListingItemIndexContainer / ProfileIndexContainer
+* ListingItemIndexContainer
 * ListingItemIndex (can be reused!)
 * ListingItemIndexItem
+* User Index Container(with user info)
 
 
-**Item Show**
-* ListingItemShowContainer
-* ItemShow
-
-**ListingItem Form**
-* ListingItemFormContainer
-* ListingItemForm
-
-
-**User Search**
+**Item Search**
 * UserSearchIndexContainer
 * UserSearchIndex
 * UserSearchIndexItem
