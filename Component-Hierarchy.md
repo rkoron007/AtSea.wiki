@@ -18,10 +18,10 @@
 
 **Listings**
 
-ListingIndexContainer
-ListingIndex
-ListingIndexItems
-(Listing Show)
+* ListingIndexContainer
+* ListingIndex
+* ListingIndexItems
+* (Listing Show)
 
 **User Pager**
 * ListingItemIndexContainer
