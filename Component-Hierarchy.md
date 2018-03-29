@@ -50,6 +50,5 @@
 * ListingItemIndex (can be reused!)
 * ListingItemIndexItem
 * User Index Container(with user info)
-
-
+![User Profile](https://i.imgur.com/wGejKD8.png)
 
