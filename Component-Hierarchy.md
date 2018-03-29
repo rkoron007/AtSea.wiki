@@ -4,7 +4,7 @@
 * Footer
 * Header
 
-![stufff](Register Modal- AtSea.png)
+![stufff](/AA/Register Modal- AtSea.png)
 
 
 **Header**
