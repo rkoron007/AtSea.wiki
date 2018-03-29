@@ -18,7 +18,7 @@
 | id | integer | not null, primary key |
 | user_id | integer | not null, foreign key |
 | img_url | string | not null |
-| description | string | not null |
+| description | text | not null |
 | title | string | not null |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
@@ -33,7 +33,7 @@
 | author_id | integer | not null, foriegn key |
 | item_id | integer | not null, foreign key |
 | rating | integer | not null |
-| body | string | not null |
+| body | text | not null |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 
@@ -47,7 +47,7 @@
 | Column Name | Data Type | Details |
 | --- | --- | --- |
 | id | integer | not null, primary key |
-| user_id | integer | not null, foreign key |
+| user_id | integer | not null, foreign key, unique |
 | item_id | integer | not null, foreign key |
 | quantity | integer | not null |
 | created_at | datetime | not null |
