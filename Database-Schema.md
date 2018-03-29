@@ -28,7 +28,6 @@
 | Column Name | Data Type | Details |
 | --- | --- | --- |
 | id | integer | not null, primary key |
-| creator_id | integer | not null, foreign key |
 | shop_id | integer | not null, foreign key |
 | img_url | string | not null |
 | description | string | not null |
@@ -36,7 +35,6 @@
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 
-* creator_id references users
 * shop_id references shops
 
 **Comments/Reviews**
