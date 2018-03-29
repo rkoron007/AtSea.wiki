@@ -4,7 +4,9 @@
 * Footer
 * Header
 
-![alt-text](https://photos.google.com/photo/AF1QipPQEXM85-gw1kLEzbPCgYCcjPgD7Qi_om1sS3tm)
+![stufff](Register Modal- AtSea.png)
+
+
 **Header**
 **Components:**
 * Search
