@@ -10,32 +10,20 @@
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 
-**Shop**
-
-| Column Name | Data Type | Details |
-| --- | --- | --- |
-| id | integer | not null, primary key |
-| shop_owner_id | integer | not null, foreign key |
-| shop_name | string | not null, unique |
-| created_at | datetime | not null |
-| updated_at | datetime | not null |
-
-* shop_owner_id references users
-
 **Items**
 
 
 | Column Name | Data Type | Details |
 | --- | --- | --- |
 | id | integer | not null, primary key |
-| shop_id | integer | not null, foreign key |
+| user_id | integer | not null, foreign key |
 | img_url | string | not null |
 | description | string | not null |
 | title | string | not null |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 
-* shop_id references shops
+* user_id references users
 
 **Comments/Reviews**
 
