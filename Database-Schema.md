@@ -10,7 +10,7 @@
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 
-**Store**
+**Shop**
 
 | Column Name | Data Type | Details |
 | --- | --- | --- |
@@ -20,7 +20,7 @@
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 
-* shop_ownder_id references users
+* shop_owner_id references users
 
 **Items**
 
