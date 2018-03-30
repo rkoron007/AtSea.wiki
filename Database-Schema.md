@@ -2,56 +2,58 @@
 
 | Column Name | Data Type | Details |
 | --- | --- | --- |
-| id | integer | not null, primary key |
-| username| string | not null, indexed, unique |
-| img_url | string | not null |
-| password_digest| string | not null |
-| session_token | string | not null, indexed, unique |
-| created_at | datetime | not null |
-| updated_at | datetime | not null |
+| `id` | integer | not null, primary key |
+| `username`| string | not null, indexed, unique |
+| `img_url` | string | not null |
+| `password_digest`| string | not null |
+| `session_token` | string | not null, indexed, unique |
+| `created_at` | datetime | not null |
+| `updated_at` | datetime | not null |
 
 **Items**
 
 
 | Column Name | Data Type | Details |
 | --- | --- | --- |
-| id | integer | not null, primary key |
-| user_id | integer | not null, foreign key |
-| img_url | string | not null |
-| description | text | not null |
-| title | string | not null |
-| created_at | datetime | not null |
-| updated_at | datetime | not null |
+| `id` | integer | not null, primary key |
+| `user_id` | integer | not null, foreign key |
+| `img_url` | string | not null |
+| `description` | text | not null |
+| `title` | string | not null |
+| `created_at` | datetime | not null |
+| `updated_at` | datetime | not null |
 
+* index on [:title] for search purposes
+* index on [:description] for search purposes
 * user_id references users
 
 **Comments/Reviews**
 
 | Column Name | Data Type | Details |
 | --- | --- | --- |
-| id | integer | not null, primary key |
-| author_id | integer | not null, foriegn key |
-| item_id | integer | not null, foreign key |
-| rating | integer | not null |
-| body | text | not null |
-| created_at | datetime | not null |
-| updated_at | datetime | not null |
+| `id` | integer | not null, primary key |
+| `author_id` | integer | not null, foriegn key |
+| `item_id` | integer | not null, foreign key |
+| `rating` | floats | not null |
+| `body` | text | not null |
+| `created_at` | datetime | not null |
+| `updated_at` | datetime | not null |
 
 * author_id references users
 * item_id references Items
 * index on [:author_id, :item_id], unique: true
 
 
-**Shopping Cart Item**
+**Shopping Cart**
 
 | Column Name | Data Type | Details |
 | --- | --- | --- |
-| id | integer | not null, primary key |
-| user_id | integer | not null, foreign key, unique |
-| item_id | integer | not null, foreign key |
-| quantity | integer | not null |
-| created_at | datetime | not null |
-| updated_at | datetime | not null |
+| `id` | integer | not null, primary key |
+| `user_id` | integer | not null, foreign key|
+| `item_id` | integer | not null, foreign key, unique  |
+| `quantity` | integer | not null |
+| `created_at` | datetime | not null |
+| `updated_at` | datetime | not null |
 
 * user_id references users
 * item_id references Items
