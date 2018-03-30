@@ -18,8 +18,8 @@
 | `id` | integer | not null, primary key |
 | `user_id` | integer | not null, foreign key |
 | `img_url` | string | not null |
-| `description` | text | not null |
-| `title` | string | not null |
+| `description` | text | not null, indexed |
+| `title` | string | not null, indexed |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
@@ -34,7 +34,7 @@
 | `id` | integer | not null, primary key |
 | `author_id` | integer | not null, foriegn key |
 | `item_id` | integer | not null, foreign key |
-| `rating` | floats | not null |
+| `rating` | float | not null |
 | `body` | text | not null |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
