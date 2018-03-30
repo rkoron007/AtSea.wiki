@@ -25,7 +25,7 @@
 
 * index on [:title] for search purposes
 * index on [:description] for search purposes
-* user_id references users
+* `user_id` references users
 
 **Comments/Reviews**
 
@@ -39,8 +39,8 @@
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
-* author_id references users
-* item_id references Items
+* `author_id` references `users`
+* `item_id` references Items
 * index on [:author_id, :item_id], unique: true
 
 
@@ -55,5 +55,5 @@
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
-* user_id references users
-* item_id references Items
+* `user_id` references users
+* `item_id` references Items
