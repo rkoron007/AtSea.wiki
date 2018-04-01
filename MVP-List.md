@@ -15,7 +15,7 @@
 * Users can add a quantity of items to their cart
 ### 5. Comments/Reviews(2 days)
 * Users can create comments on item listings
-* Comments are created with a review score that is averaged and displayed for each item. ## # 
+* Comments are created with a review score that is averaged and displayed for each item. 
 ### 6. Search (3 days)
   * Users can search Listings by tit#le.
 ### 7. A production README (0.5 days)
