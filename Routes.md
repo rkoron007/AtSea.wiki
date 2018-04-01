@@ -29,10 +29,10 @@ GET / StaticPagesController#root
 * `PATCH /api/items/:id` - update an item 
 
 #### **`Comments/Reviews:`**
-`POST /api/items/:item_id/comments` - create a comment on an item
-`DELETE /api/items/:item_id/comments/:id` - delete a comment on an item
+* `POST /api/items/:item_id/comments` - create a comment on an item
+* `DELETE /api/items/:item_id/comments/:id` - delete a comment on an item
 
 #### **`Cart:`**
-`GET api/carts/:user_id` - returns user's shopping cart
-`GET api/carts/:user_id/:item_id` - adds an item to a user's shopping cart
-`DELETE api/carts/:user_id/:item_id` - remove an item from shopping cart
+* `GET api/carts/:user_id` - returns user's shopping cart
+* `GET api/carts/:user_id/:item_id` - adds an item to a user's shopping cart
+* `DELETE api/carts/:user_id/:item_id` - remove an item from shopping cart
