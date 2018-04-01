@@ -21,7 +21,6 @@
 
 
 
-
 ![Listing Index](https://i.imgur.com/SuJzpvY.png)
 
 
@@ -52,4 +51,4 @@
 
 
 
-![Edit Item](https://i.imgur.com/pACUq7u.png)
+``![Edit Item](https://i.imgur.com/pACUq7u.png)
