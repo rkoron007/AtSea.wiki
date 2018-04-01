@@ -1,1 +1,1 @@
-Welcome to the AtSea wiki!
+Welcome to the AtSea wiki! AtSea is the Etsy clone for all your nautical needs.
