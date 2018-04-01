@@ -7,3 +7,4 @@ AtSea is the Etsy clone for all your nautical needs.
 * [MVP List](https://github.com/rkoron007/AtSea/wiki/MVP-List)
 * [Routes](https://github.com/rkoron007/AtSea/wiki/Routes)
 * [Sample State](https://github.com/rkoron007/AtSea/wiki/Sample-State)
+* [https://github.com/rkoron007/AtSea/wiki/WireFrames](WireFrames)
