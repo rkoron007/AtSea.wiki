@@ -52,11 +52,11 @@
 ### **Listing Show:**
 **Components:**
 * ListingShowContainer
-* ListingShow
-1.  CommentsContainer
-2.  CommentsIndex
-3.  CommentsItem
-* CommentsForm Container
+  * ListingShow
+* CommentsContainer
+  * CommentsIndex
+    * CommentsItem
+      * CommentsForm Container
 
 
 ![Listing Show](https://i.imgur.com/hJHy6Kv.png)
@@ -75,5 +75,8 @@ Below the Comments There is a Form for Creating more Comments
 * ListingForm
 
 ![Create New Listing](https://i.imgur.com/oWM97F7.png)
+
+
+Update a Listing looks similar but with pre-filled text fields.
 ![Edit Item](https://i.imgur.com/pACUq7u.png)
 
