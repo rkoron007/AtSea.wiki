@@ -1,54 +1,73 @@
-**App**
+# **App**
 * NavBar
 * MainPage 
 * Footer
 * Header
 
-![Main Page](https://i.imgur.com/7UO6GrH.png)
+![Main Page](https://i.imgur.com/ZLGRCEV.png)
 
-**Header**
+# **Header**
 **Components:**
-* Search
+* Search Container
 * Current User Session
-* Cart
+* Cart Container
 
 
-**Shopping Cart Show**
-![Shopping Cart Show](https://i.imgur.com/EbrZOxG.png)
+# **Shopping Cart Show**
+**Components:**
+* ListingIndexItems
+![Shopping Cart Show](https://i.imgur.com/ZLGRCEV.png)
 
-**Item Search**
-* UserSearchIndexContainer
-* UserSearchIndex
-* UserSearchIndexItem
+# **Item Search**
+* ItemSearchIndexContainer
+* ItemSearchIndex
+* ItemIndexItem
 
 
-
-
-**Session Form Modal**
-* SessionFormContainer
+# **Session Form Modal**
+* SignInContainer
+* SignOutContainer
 * SessionForm
 
-![Session Modal](https://i.imgur.com/3Bs4w50.png)
+![Session Modal](https://i.imgur.com/HaldfBr.png)
 
-**Listings**
 
+# **User Show Pager**
+**Components:**
+* ListingItemIndexContainer
+* ListingItemIndex (can be reused!)
+* ListingItemIndividualItem(ListingItemIndexItem)
+* UserIndexContainer(with user info)
+![User Profile]()
+
+# **Listings**
+
+### **Listing Index:**
+**Components:**
 * ListingIndexContainer
 * ListingIndex
 * ListingIndexItems
-* (Listing Show)
+![Listing Index]()
 
-![Listing Index](https://i.imgur.com/mO8o49e.png)
+### **Listing Show:**
+**Components:**
+* ListingShowContainer
+* ListingShow
+1.  CommentsContainer
+2.  CommentsIndex
+3.  CommentsItem
+* CommentsForm Container
 
-![Create New Listing](https://i.imgur.com/gbVtqq5.png)
-![Edit Item](https://i.imgur.com/3GNCDrC.png)
-![Listing Show](https://i.imgur.com/UKJAPlZ.png)
-![Listing Show 2](https://i.imgur.com/8yTLCuP.png)
+
+![Listing Show](https://i.imgur.com/HaldfBr.png)
+![Listing Show 2](https://i.imgur.com/HaldfBr.png
+![Comment Form](https://i.imgur.com/0SJdkIM.png))
 
 
-**User Pager**
-* ListingItemIndexContainer
-* ListingItemIndex (can be reused!)
-* ListingItemIndexItem
-* User Index Container(with user info)
-![User Profile](https://i.imgur.com/wGejKD8.png)
+### **Listing Create/Edit:**
+* ListingFormContainer
+* ListingForm
+
+![Create New Listing](https://i.imgur.com/pACUq7u.png)
+![Edit Item](https://i.imgur.com/pACUq7u.png)
 
