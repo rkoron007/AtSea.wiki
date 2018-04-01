@@ -9,8 +9,8 @@
 * `/users/:userId` - user profile with their listed items
 * `/items` - view all items
 * `/items/new` - create a item
-* `/items/:item_id` - show an item (can comment on item here as well)
-* `/items/:item_id/edit` - edit a item
+* `/items/:itemId` - show an item (can comment on item here as well)
+* `/items/:itemId/edit` - edit a item
 
 ### **HTML Routes:**
 GET / StaticPagesController#root
