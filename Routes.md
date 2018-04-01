@@ -6,8 +6,8 @@
 * `/signup`
 * `/cart` - view shopping cart
 * `/search` - search items
-* `/users/:userId` - user profile
-* `/items/` - view all items
+* `/users/:userId` - user profile with their listed items
+* `/items` - view all items
 * `/items/new` - create a item
 * `/items/:item_id` - show an item (can comment on item here as well)
 * `/items/:item_id/edit` - edit a item
