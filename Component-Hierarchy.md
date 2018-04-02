@@ -7,21 +7,20 @@
 ![Main Page](https://i.imgur.com/ZLGRCEV.png)
 
 # **Header**
-**Components:**
 * Search Container
 * Current User Session
 * Cart Container
 
 
 # **Shopping Cart Show**
-**Components:**
 * ShowItemContainer
+  * ShowItem
 ![Shopping Cart Show](https://i.imgur.com/q0rxQn7.png)
 
 # **Item Search**
 * ItemSearchIndexContainer
-* ItemSearchIndex
-* ItemIndexItem
+  * ItemSearchIndex
+    * ItemIndexItem
 
 
 # **Session Form Modal**
@@ -33,24 +32,22 @@
 
 
 # **User Show Page**
-**Components:**
 * ListingItemIndexContainer
-* ListingItemIndex (can be reused!)
-* ListingItemIndividualItem(ListingItemIndexItem)
-* UserIndexContainer(with user info)
+  * ListingItemIndex
+    * ListingItemIndexItems
+* UserShowContainer
+  * UserShow
 ![User Profile](https://i.imgur.com/8EMboRA.png)
 
 # **Item Listings**
 
 ### **Listing Index:**
-**Components:**
 * ListingIndexContainer
-* ListingIndex
-* ListingIndexItems
+  * ListingIndex
+    * ListingIndexItems
 ![Listing Index](https://i.imgur.com/SuJzpvY.png)
 
 ### **Listing Show:**
-**Components:**
 * ListingShowContainer
   * ListingShow
 * CommentsContainer
@@ -72,8 +69,8 @@ Below the Comments There is a Form for Creating more Comments
 
 ### **Listing Create/Edit:**
 * ItemFormEditContainer
-* ItemFormCreateContainer
-* ItemForm
+  * ItemFormCreateContainer
+    * ItemForm
 
 ![Create New Listing](https://i.imgur.com/oWM97F7.png)
 
