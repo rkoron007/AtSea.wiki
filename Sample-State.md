@@ -34,6 +34,7 @@
         id: 1,
         userId: 4,
         imgUrl:"pictureofaboat.jpeg",
+        price: 1600
         description:"Boat for Boating",
         title:"Solid gold boat!",
       }
