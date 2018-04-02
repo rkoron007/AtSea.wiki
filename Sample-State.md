@@ -37,14 +37,15 @@
         price: 1600
         description:"Boat for Boating",
         title:"Solid gold boat!",
+        averageRating: 3.5,
+        commentIds: [1,2],
       }
     }
     shoppingCart: {
       89: {
         id: 89,
-        userId: 2,
         itemId: 44,
-        quantity: 72,
+        quantity: 13,
       }
     }
   }
