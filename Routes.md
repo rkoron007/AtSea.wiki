@@ -34,7 +34,7 @@ GET / StaticPagesController#root
 
 #### **`Comments/Reviews:`**
 * `POST /api/items/:item_id/comments` - create a comment on an item
-* `DELETE /api/items/:item_id/comments/:id` - delete a comment on an item
+* `DELETE /api/comments/:id` - delete a comment on an item
 
 #### **`Cart:`**
 * `GET api/carts/` - returns user's shopping cart
