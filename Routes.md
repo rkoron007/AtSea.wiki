@@ -21,6 +21,10 @@ GET / StaticPagesController#root
 * `GET /api/users` returns user information of displayed items 
 * `POST /api/users` -sign up
 
+#### **`Session:`**
+* `POST /api/session` -logs in the user
+* `DELETE /api/session` -logs the user out
+
 #### **`Items:`**
 * `GET /api/items` - returns relevant items
 * `GET /api/items/:id` - returns an item
