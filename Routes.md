@@ -13,7 +13,7 @@
 * `/items/:itemId/edit` - edit a item
 
 ### **HTML Routes:**
-GET / StaticPagesController#root
+`GET /` - StaticPagesController#root
 
 ## **API Endpoints:**
 
