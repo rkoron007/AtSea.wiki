@@ -20,10 +20,12 @@
 | `img_url` | string | not null |
 | `description` | text | not null, indexed |
 | `title` | string | not null, indexed |
+| `price` | float | not null, indexed |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
 * index on [:title] for search purposes
+* index on [:price] for filtering purposes
 * index on [:description] for search purposes
 * `user_id` references users
 
