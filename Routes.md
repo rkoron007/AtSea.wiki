@@ -33,6 +33,6 @@ GET / StaticPagesController#root
 * `DELETE /api/items/:item_id/comments/:id` - delete a comment on an item
 
 #### **`Cart:`**
-* `GET api/carts/:user_id` - returns user's shopping cart
-* `GET api/carts/:user_id/:item_id` - adds an item to a user's shopping cart
-* `DELETE api/carts/:user_id/:item_id` - remove an item from shopping cart
+* `GET api/carts/` - returns user's shopping cart
+* `GET api/carts/:item_id` - adds an item to a user's shopping cart
+* `DELETE api/carts/:item_id` - remove an item from shopping cart
