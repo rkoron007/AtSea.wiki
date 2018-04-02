@@ -15,7 +15,7 @@
 
 # **Shopping Cart Show**
 **Components:**
-* ListingIndexItems
+* ShowItemContainer
 ![Shopping Cart Show](https://i.imgur.com/q0rxQn7.png)
 
 # **Item Search**
@@ -71,8 +71,9 @@ Below the Comments There is a Form for Creating more Comments
 
 
 ### **Listing Create/Edit:**
-* ListingFormContainer
-* ListingForm
+* ItemFormEditContainer
+* ItemFormCreateContainer
+* ItemForm
 
 ![Create New Listing](https://i.imgur.com/oWM97F7.png)
 
