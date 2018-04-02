@@ -1,37 +1,44 @@
 # **App**
-* NavBar
-* MainPage 
-* Footer
-* Header
+* Root
+  * App
+    * NavBar
+    * MainPage 
+    * Footer
+
+# **Header**
+Components:
+* SessionButtonsContainer
+    * SessionButtons
+    * State: CurrentUser Session
+* Link to Cart Container
+  *Route: /#/carts
+* ItemSearchContainer
+  * ItemSearchIndex
+    * ItemSearchItem
 
 ![Main Page](https://i.imgur.com/ZLGRCEV.png)
 
-# **Header**
-* Search Container
-* Current User Session
-* Cart Container
-
-
 # **Shopping Cart Show**
-* ShowItemContainer
-  * ShowItem
+Components:
+* ShoppingCartContainer
+  * Route: /#/carts
+  * State: cartItems
+  * ShoppingCartIndex
+    * ShoppingCartItem
 ![Shopping Cart Show](https://i.imgur.com/q0rxQn7.png)
-
-# **Item Search**
-* ItemSearchIndexContainer
-  * ItemSearchIndex
-    * ItemIndexItem
 
 
 # **Session Form Modal**
-* SignInContainer
-* SignOutContainer
-* SessionForm
+Components:
+  * SignInContainer
+  * SignOutContainer
+    * SessionForm
 
 ![Session Modal](https://i.imgur.com/HaldfBr.png)
 
 
 # **User Show Page**
+Components:
 * ListingItemIndexContainer
   * ListingItemIndex
     * ListingItemIndexItems
@@ -42,12 +49,14 @@
 # **Item Listings**
 
 ### **Listing Index:**
+Components:
 * ListingIndexContainer
   * ListingIndex
     * ListingIndexItems
 ![Listing Index](https://i.imgur.com/SuJzpvY.png)
 
 ### **Listing Show:**
+Components:
 * ListingShowContainer
   * ListingShow
 * CommentsContainer
@@ -68,6 +77,7 @@ Below the Comments There is a Form for Creating more Comments
 
 
 ### **Listing Create/Edit:**
+Components:
 * ItemFormEditContainer
   * ItemFormCreateContainer
     * ItemForm
