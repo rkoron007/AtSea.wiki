@@ -10,6 +10,7 @@
 ## **Header**
 Components:
 * `HeaderContainer`
+* `Splash Container`
   * `SessionButtonsContainer`
       * `SessionButtons`
       * State: `session`
