@@ -1,26 +1,26 @@
-# **App**
+# React Component Hierarchy with Wireframes
+
+## **App**
 * `Root`
   * `App`
     * `Header`
     * `MainPage` 
     * `Footer`
 
-# **Header**
+## **Header**
 Components:
 * `HeaderContainer`
   * `SessionButtonsContainer`
       * `SessionButtons`
       * State: `session`
   * `ItemSearchContainer`
-    * `ItemSearchIndex`
-      * `ItemSearchItem`
-        * Route: `/search`
-        * State: `ui`
-MainPage:
-Route: `/`
+    * Route: `/search`
+    * State: none (will be made with separate ajax request)
+##**MainPage:**
+* Route: `/`
 ![Main Page](https://i.imgur.com/ZLGRCEV.png)
 
-# **Shopping Cart Show**
+## **Shopping Cart Show**
 Components:
 * `ShoppingCartContainer`
   * Route: `/cart`
@@ -30,7 +30,7 @@ Components:
 ![Shopping Cart Show](https://i.imgur.com/q0rxQn7.png)
 
 
-# **Session Form Modal**
+## **Session Form Modal**
 Components:
   * `SignInContainer`
   * `SignOutContainer`
@@ -42,34 +42,34 @@ Components:
 ![Session Modal](https://i.imgur.com/HaldfBr.png)
 
 
-# **User Show Page**
+## **User Show Page**
 Components:
 * `User Show Container`
   * `UserShow`
-  * `ListingItemIndexContainer`
-    * `ListingItemIndex`
-      * `ListingItemIndexItems`
+  * `ItemIndexContainer`
+    * `ItemIndex`
+      * `ItemIndexItems`
       *  Route `/users/:userId`
-      *  State `user, items`
+      *  State `user[:id], items[:id]`
 ![User Profile](https://i.imgur.com/8EMboRA.png)
 
-### **Listing Index:**
+## **Item Index:**
 Components:
-* `ListingIndexContainer`
+* `ItemIndexContainer`
   * Route: `/items`
   * State: `items, users`
-  * `ListingIndex`
-    * `ListingIndexItems`
+  * `ItemIndex`
+    * `ItemIndexItems`
     * State: `user[:id], items[:id]`
 ![Listing Index](https://i.imgur.com/SuJzpvY.png)
 
-### **Listing Show:**
+## **Item Show:**
 Components:
-* `ListingShowContainer`
-  * `ListingShow`
+* `ItemShowContainer`
+  * `ItemShow`
 * `CommentsContainer`
   * `CommentsIndex`
-    * `CommentsItem`
+    * `CommentsItems`
       * `CommentsForm`
  
 ![Listing Show](https://i.imgur.com/hJHy6Kv.png)
@@ -83,9 +83,9 @@ Below the Comments There is a Form for Creating more Comments
 ![Comment Form](https://i.imgur.com/0SJdkIM.png)
 
 
-### **Listing Create/Edit:**
+## **Item Create/Edit:**
 Components:
-* `ItemForm Container`
+* `ItemFormContainer`
    * Routes: `/items/new` or `/items/:itemId/edit`
    * State: `errors.itemForm`
 
