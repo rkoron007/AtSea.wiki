@@ -56,6 +56,6 @@
 | `quantity` | integer | not null |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
-* index on [:user_id, :item_id], unique: true
+
 * `user_id` references users
 * `item_id` references Items
