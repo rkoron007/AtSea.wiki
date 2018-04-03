@@ -16,6 +16,7 @@ Components:
   * `ItemSearchContainer`
     * Route: `/search`
     * State: none (will be made with separate ajax request)
+
 ##**MainPage:**
 * Route: `/`
 ![Main Page](https://i.imgur.com/ZLGRCEV.png)
