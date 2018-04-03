@@ -1,67 +1,73 @@
 # **App**
-* Root
-  * App
-    * Header
-    * MainPage 
-    * Footer
+* Root`
+  *`App`
+    * `Header`
+    * `MainPage` 
+    * `Footer`
 
 # **Header**
 Components:
-* HeaderContainer
-  * SessionButtonsContainer
-      * SessionButtons
-      * State: CurrentUser Session
-  * ItemSearchContainer
-    * ItemSearchIndex
-      * ItemSearchItem
-
+* `HeaderContainer`
+  * `SessionButtonsContainer`
+      * `SessionButtons`
+      * State: `session`
+  * `ItemSearchContainer`
+    * `ItemSearchIndex`
+      * `ItemSearchItem`
+        * Route: `/search`
+MainPage:
+Route: `/`
 ![Main Page](https://i.imgur.com/ZLGRCEV.png)
 
 # **Shopping Cart Show**
 Components:
-* ShoppingCartContainer
-  * Route: /#/carts
-  * State: cartItems
-  * ShoppingCartIndex
-    * ShoppingCartItem
+* `ShoppingCartContainer`
+  * Route: `/cart`
+  * State:`cartItems`
+  * `ShoppingCartIndex`
+    * `ShoppingCartItem`
+Route: `/cart`
 ![Shopping Cart Show](https://i.imgur.com/q0rxQn7.png)
 
 
 # **Session Form Modal**
 Components:
-  * SignInContainer
-  * SignOutContainer
-    * SessionForm
+  * `SignInContainer`
+  * `SignOutContainer`
+    * `SessionForm`
+      * Routes: `/login` or `/signup`
+  
 
 ![Session Modal](https://i.imgur.com/HaldfBr.png)
 
 
 # **User Show Page**
 Components:
-* User Show Container
-  * UserShow
-  * ListingItemIndexContainer
-    * ListingItemIndex
-      * ListingItemIndexItems
+* `User Show Container`
+  * `UserShow`
+  * `ListingItemIndexContainer`
+    * `ListingItemIndex`
+      * `ListingItemIndexItems`
+      * `Route /users/:userId`
 ![User Profile](https://i.imgur.com/8EMboRA.png)
 
 ### **Listing Index:**
 Components:
-* ListingIndexContainer
-  * ListingIndex
-    * ListingIndexItems
+* `ListingIndexContainer`
+  * `ListingIndex`
+    * `ListingIndexItems`
+Route: `/items`
 ![Listing Index](https://i.imgur.com/SuJzpvY.png)
 
 ### **Listing Show:**
 Components:
-* ListingShowContainer
-  * ListingShow
-* CommentsContainer
-  * CommentsIndex
-    * CommentsItem
-      * CommentsForm
-
-
+* `ListingShowContainer`
+  * `ListingShow`
+* `CommentsContainer`
+  * `CommentsIndex`
+    * `CommentsItem`
+      * `CommentsForm`
+      *Route: `/items/:itemId`
 ![Listing Show](https://i.imgur.com/hJHy6Kv.png)
 
 
@@ -75,7 +81,8 @@ Below the Comments There is a Form for Creating more Comments
 
 ### **Listing Create/Edit:**
 Components:
-* ItemForm Container
+* `ItemForm Container`
+   * Routes: `/items/new` or `/items/:itemId/edit`
 
 ![Create New Listing](https://i.imgur.com/oWM97F7.png)
 
