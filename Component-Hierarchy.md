@@ -1,20 +1,19 @@
 # **App**
 * Root
   * App
-    * NavBar
+    * Header
     * MainPage 
     * Footer
 
 # **Header**
 Components:
-* SessionButtonsContainer
-    * SessionButtons
-    * State: CurrentUser Session
-* Link to Cart Container
-  *Route: /#/carts
-* ItemSearchContainer
-  * ItemSearchIndex
-    * ItemSearchItem
+* HeaderContainer
+  * SessionButtonsContainer
+      * SessionButtons
+      * State: CurrentUser Session
+  * ItemSearchContainer
+    * ItemSearchIndex
+      * ItemSearchItem
 
 ![Main Page](https://i.imgur.com/ZLGRCEV.png)
 
@@ -39,14 +38,12 @@ Components:
 
 # **User Show Page**
 Components:
-* ListingItemIndexContainer
-  * ListingItemIndex
-    * ListingItemIndexItems
-* UserShowContainer
+* User Show Container
   * UserShow
+  * ListingItemIndexContainer
+    * ListingItemIndex
+      * ListingItemIndexItems
 ![User Profile](https://i.imgur.com/8EMboRA.png)
-
-# **Item Listings**
 
 ### **Listing Index:**
 Components:
@@ -62,7 +59,7 @@ Components:
 * CommentsContainer
   * CommentsIndex
     * CommentsItem
-      * CommentsForm Container
+      * CommentsForm
 
 
 ![Listing Show](https://i.imgur.com/hJHy6Kv.png)
@@ -78,9 +75,7 @@ Below the Comments There is a Form for Creating more Comments
 
 ### **Listing Create/Edit:**
 Components:
-* ItemFormEditContainer
-  * ItemFormCreateContainer
-    * ItemForm
+* ItemForm Container
 
 ![Create New Listing](https://i.imgur.com/oWM97F7.png)
 
