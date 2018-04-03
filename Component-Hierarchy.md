@@ -1,6 +1,6 @@
 # **App**
 * `Root`
-  *`App`
+  * `App`
     * `Header`
     * `MainPage` 
     * `Footer`
