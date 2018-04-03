@@ -49,15 +49,18 @@ Components:
   * `ListingItemIndexContainer`
     * `ListingItemIndex`
       * `ListingItemIndexItems`
-      * `Route /users/:userId`
+      *  Route `/users/:userId`
+      *  State `user, items`
 ![User Profile](https://i.imgur.com/8EMboRA.png)
 
 ### **Listing Index:**
 Components:
 * `ListingIndexContainer`
+  * Route: `/items`
+  * State: `items, users`
   * `ListingIndex`
     * `ListingIndexItems`
-Route: `/items`
+    * State: `user[:id], items[:id]`
 ![Listing Index](https://i.imgur.com/SuJzpvY.png)
 
 ### **Listing Show:**
@@ -68,7 +71,7 @@ Components:
   * `CommentsIndex`
     * `CommentsItem`
       * `CommentsForm`
-      *Route: `/items/:itemId`
+ 
 ![Listing Show](https://i.imgur.com/hJHy6Kv.png)
 
 
