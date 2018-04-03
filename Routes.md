@@ -38,5 +38,5 @@
 
 #### **`Cart:`**
 * `GET api/carts/` - returns user's shopping cart
-* `GET api/carts/:item_id` - adds an item to a user's shopping cart
+* `POST api/carts/:item_id` - adds an item to a user's shopping cart
 * `DELETE api/carts/:item_id` - remove an item from shopping cart
