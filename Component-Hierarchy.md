@@ -15,6 +15,7 @@ Components:
     * `ItemSearchIndex`
       * `ItemSearchItem`
         * Route: `/search`
+        * State: `ui`
 MainPage:
 Route: `/`
 ![Main Page](https://i.imgur.com/ZLGRCEV.png)
@@ -26,7 +27,6 @@ Components:
   * State:`cartItems`
   * `ShoppingCartIndex`
     * `ShoppingCartItem`
-Route: `/cart`
 ![Shopping Cart Show](https://i.imgur.com/q0rxQn7.png)
 
 
@@ -36,7 +36,8 @@ Components:
   * `SignOutContainer`
     * `SessionForm`
       * Routes: `/login` or `/signup`
-  
+      * State: `errors.login`
+
 
 ![Session Modal](https://i.imgur.com/HaldfBr.png)
 
@@ -83,6 +84,7 @@ Below the Comments There is a Form for Creating more Comments
 Components:
 * `ItemForm Container`
    * Routes: `/items/new` or `/items/:itemId/edit`
+   * State: `errors.itemForm`
 
 ![Create New Listing](https://i.imgur.com/oWM97F7.png)
 
