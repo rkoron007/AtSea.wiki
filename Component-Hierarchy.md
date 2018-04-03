@@ -17,7 +17,7 @@ Components:
     * Route: `/search`
     * State: none (will be made with separate ajax request)
 
-##**MainPage:**
+## **MainPage:**
 * Route: `/`
 ![Main Page](https://i.imgur.com/ZLGRCEV.png)
 
