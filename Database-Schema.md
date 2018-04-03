@@ -51,11 +51,11 @@
 | Column Name | Data Type | Details |
 | --- | --- | --- |
 | `id` | integer | not null, primary key |
-| `user_id` | integer | not null, foreign key, unique |
-| `item_id` | integer | not null, foreign key, unique  |
+| `user_id` | integer | not null, foreign key |
+| `item_id` | integer | not null, foreign key  |
 | `quantity` | integer | not null |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
-
+* index on [:user_id, :item_id], unique: true
 * `user_id` references users
 * `item_id` references Items
