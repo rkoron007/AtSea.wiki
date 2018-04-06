@@ -20,7 +20,14 @@ Components:
 
 ## **MainPage:**
 * Route: `/`
+Components:
+* `ItemIndexContainer`
+  * State: `items, users`
+  * `ItemIndex`
+    * `ItemIndexItems`
+    * State: `user[:id], items[:id]`
 ![Main Page](https://i.imgur.com/ZLGRCEV.png)
+
 
 ## **Shopping Cart Show**
 Components:
@@ -48,11 +55,11 @@ Components:
 Components:
 * `User Show Container`
   * `UserShow`
+    *  Route `/users/:userId`
+    *  State `user[:id], items[:id]`
   * `ItemIndexContainer`
     * `ItemIndex`
       * `ItemIndexItems`
-      *  Route `/users/:userId`
-      *  State `user[:id], items[:id]`
 ![User Profile](https://i.imgur.com/8EMboRA.png)
 
 ## **Item Index:**
@@ -69,10 +76,13 @@ Components:
 Components:
 * `ItemShowContainer`
   * `ItemShow`
+  * State: `user[:id], items[:id], items`
+  * Route: `/items/:itemId`
 * `CommentsContainer`
   * `CommentsIndex`
     * `CommentsItems`
       * `CommentsForm`
+      * State: `comments[:id], items[:id]`
  
 ![Listing Show](https://i.imgur.com/hJHy6Kv.png)
 
