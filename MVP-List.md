@@ -17,7 +17,7 @@
 * Users can create comments on item listings
 * Comments are created with a review score that is averaged and displayed for each item. 
 ### 6. Search (3 days)
-  * Users can search Listings by tit#le.
+  * Users can search Listings by title.
 ### 7. A production README (0.5 days)
 
 **Total: 10 days**
