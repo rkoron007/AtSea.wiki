@@ -37,6 +37,6 @@
 * `DELETE /api/comments/:id` - delete a review on an item
 
 #### **`Cart:`**
-* `GET api/cart/` - returns user's shopping cart
-* `POST api/cart/:item_id` - adds an item to a user's shopping cart
-* `DELETE api/cart/:item_id` - remove an item from shopping cart
+* `GET api/carts/` - returns user's shopping cart
+* `POST api/cart_items/:item_id` - adds an item to a user's shopping cart
+* `DELETE api/cart_items/:item_id` - remove an item from shopping cart
