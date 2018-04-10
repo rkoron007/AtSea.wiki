@@ -69,5 +69,5 @@
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
-* `cart_id` references users
+* `cart_id` references carts
 * `item_id` references Items
