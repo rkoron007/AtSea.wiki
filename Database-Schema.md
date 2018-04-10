@@ -29,7 +29,7 @@
 * index on [:description] for search purposes
 * `user_id` references users
 
-**Comments/Reviews**
+**Reviews**
 
 | Column Name | Data Type | Details |
 | --- | --- | --- |
