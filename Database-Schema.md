@@ -46,16 +46,28 @@
 * index on [:author_id, :item_id], unique: true
 
 
-**Shopping Cart**
+**Cart**
 
 | Column Name | Data Type | Details |
 | --- | --- | --- |
 | `id` | integer | not null, primary key |
 | `user_id` | integer | not null, foreign key |
+| `created_at` | datetime | not null |
+| `updated_at` | datetime | not null |
+
+* `user_id` references users
+
+
+**Cart Item**
+
+| Column Name | Data Type | Details |
+| --- | --- | --- |
+| `id` | integer | not null, primary key |
+| `cart_id` | integer | not null, foreign key |
 | `item_id` | integer | not null, foreign key  |
 | `quantity` | integer | not null |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
-* `user_id` references users
+* `cart_id` references users
 * `item_id` references Items
