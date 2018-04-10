@@ -33,8 +33,8 @@
 * `PATCH /api/items/:id` - update an item 
 
 #### **`Reviews:`**
-* `POST /api/items/:item_id/comments` - create a review on an item
-* `DELETE /api/comments/:id` - delete a review on an item
+* `POST /api/items/:item_id/reviews` - create a review on an item
+* `DELETE /api/reviews/:id` - delete a review on an item
 
 #### **`Cart:`**
 * `GET api/carts/` - returns user's shopping cart
