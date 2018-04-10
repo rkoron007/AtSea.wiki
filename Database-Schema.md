@@ -43,7 +43,7 @@
 
 * `author_id` references `users`
 * `item_id` references Items
-* index on [:author_id, :item_id], unique: true
+* index on [`:author_id, :item_id`], unique: true
 
 
 **Cart**
